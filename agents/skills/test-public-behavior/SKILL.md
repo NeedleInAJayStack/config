@@ -1,6 +1,6 @@
 ---
 name: test-public-behavior
-description: Test Public Behavior Only
+description: Test observable behavior through public APIs rather than implementation details. Use when writing, modifying, or reviewing automated tests.
 ---
 
 - **Test through public APIs.** Never expose a private method just to test

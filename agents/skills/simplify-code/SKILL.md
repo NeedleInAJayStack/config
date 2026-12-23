@@ -1,6 +1,6 @@
 ---
 name: simplify-code
-description: Simplify code implementations
+description: Apply simplicity and YAGNI principles to code implementations. Use when writing, refactoring, or reviewing code to avoid unnecessary abstractions, indirection, and dependencies.
 ---
 
 When writing code:
