@@ -6,3 +6,5 @@
   import_playbook: dev.yaml
 - name: DevOps
   import_playbook: devops.yaml
+- name: Agents
+  import_playbook: agents.yaml

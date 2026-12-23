@@ -1,0 +1,13 @@
+- name: Agents
+  hosts: localhost
+  tasks:
+    - name: Ensure agent configuration directory exists
+      ansible.builtin.file:
+        path: ~/.agents
+        state: directory
+
+    - name: Link agent skills
+      ansible.builtin.file:
+        src: ~/dev/config/agents/skills
+        dest: ~/.agents/skills
+        state: link
